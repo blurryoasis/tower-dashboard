@@ -1,0 +1,8 @@
+{
+  "name": "tower-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TOWER! — 여러 프로젝트 중 오늘 뭐부터 할지 정해주는 개인 대시보드",
+  "type": "module",
+  "engines": { "node": ">=18" }
+}
